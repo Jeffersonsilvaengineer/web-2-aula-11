@@ -1,0 +1,13 @@
+AULA 11 - SISTEMA DE SUGESTÃO DE FILMES
+1. Inicie Apache e MySQL no XAMPP.
+2. Importe banco.sql no phpMyAdmin.
+3. Copie a pasta filmes para C:\xampp\htdocs.
+4. Abra http://localhost/filmes/.
+5. Cadastre dois usuários com e-mails diferentes e datas de nascimento fictícias.
+6. Entre com o primeiro usuário, cadastre um filme e solicite amizade ao segundo.
+7. Saia, entre com o segundo, aprove a amizade, curta e comente o filme.
+8. Teste também classificação superior à idade e comentários antes da amizade.
+A senha usa SHA-256 conforme pedido do professor (não indicado para aplicações reais).
+Foto: URL de imagem. Nota: 0 a 10. Uma curtida por usuário e filme.
+Comentários: somente amigos aprovados do autor, conforme interpretação do enunciado.
+Banco independente das aulas anteriores. Não precisa excluir outros bancos.
